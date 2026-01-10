@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies</title>
+</head>
+<body>
+    <h1>Página do Francisco Ferraz</h1>
+    <hr>
+    <h2> <i> <mark><ins><a href="minha pagina.html">Início</a></ins></mark> <mark><ins><a href="pagina2.html">Sobre mim</a></ins></mark> <mark><ins><a href="curriculo front.html">Currículo</a></ins></mark>  
+        <mark><ins><a href="familia front.html">Família</a></ins></mark> <mark><ins><a href="favoritos front.html">Favoritos</a></ins> <mark><ins><a href="Hobbies front.html">Hobbies</a></ins></mark></h2> </i>
+        <hr>
+        <h2>Hobbies</h2>
+        <h3>Futebol</h3>
+        <p>Torço para o Internacional, mas não jogo só vez em quando, gosto mais de assistir.</p>
+        <h3>Treinar</h3>
+        <p>Treino crossfit 2 vezes por semana e raramente ando de bicicleta.</p>
+        <hr>
+        <h4>Feito por Francisco Ferraz</h4>
+</body>
+</html>
