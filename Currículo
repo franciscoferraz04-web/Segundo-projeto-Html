@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo</title>
+</head>
+<body>
+    <h1>Página do Francisco Ferraz</h1>
+    <hr>
+    <h2> <i> <mark><ins><a href="minha pagina.html">Início</a></ins></mark> <mark><ins><a href="pagina2.html">Sobre mim</a></ins></mark> <mark><ins><a href="curriculo front.html">Currículo</a></ins></mark>  
+        <mark><ins><a href="familia front.html">Família</a></ins></mark> <mark><ins><a href="favoritos front.html">Favoritos</a></ins> <mark><ins><a href="Hobbies front.html">Hobbies</a></ins></mark></h2> </i>
+        <hr>
+        <h2>Currículo</h2>
+        <p><i><b>Estagiário - Tecmidiaweb <small>02/2025-atual</small></b></i><br>Atuo na área de contabilidade.</p>
+        <p><i><b>Auxiliar digitaol - Agência Generator <small>04/2020-10/2022</small></b></i><br>Atuei como criador de conteúdos digitais voltados para jogos online.</p>
+        <p><i><b>Monitor Estágiario - Prefeitura de Charqueadas <small>04/2023-12/2023</small></b></i><br>Axiliei na alimentação, organização e acompanhamento de crianças especiais.</p>
+        <hr>
+        <h4>Feito por Francisco Ferraz</h4>
+        </body>
+</html>
