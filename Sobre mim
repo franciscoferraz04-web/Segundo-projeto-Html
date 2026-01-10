@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre mim</title>
+</head>
+<body>
+    <h1>Página do Francisco Ferraz</h1>
+    <hr>
+    <h2> <i> <mark><ins><a href="minha pagina.html">Início</a></ins></mark> <mark><ins><a href="pagina2.html">Sobre mim</a></ins></mark> <mark><ins><a href="curriculo front.html">Currículo</a></ins></mark>  
+        <mark><ins><a href="familia front.html">Família</a></ins></mark> <mark><ins><a href="favoritos front.html">Favoritos</a></ins> <mark><ins><a href="Hobbies front.html">Hobbies</a></ins></mark></h2> </i>
+        <hr>
+        <h2>Sobre mim</h2>
+        <p>Apelido: <b>Chico e Franks</b></p>
+        <p>Idade: <b>19</b></p>
+        <p>Cidade: <b>Charqueadas</b></p>
+        <p>Altura: <b>1,79</b></p>
+        <p>Profissão: <b>Estagiário</b></p>
+        <p>Time: <b>Internacional</b></p>
+        <p>Comida favorita: <b>Parmegiana</b></p>
+        <p>Email: <b>franciscoferraz04@gmail.com</b></p>
+        <hr>
+        <h3>Feito por Francisco Ferraz</h3>
+</body>
+</html>
