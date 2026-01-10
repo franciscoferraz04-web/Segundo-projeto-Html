@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favoritos</title>
+</head>
+<body>
+    <h1>Página do Francisco Ferraz</h1>
+    <hr>
+    <h2> <i> <mark><ins><a href="minha pagina.html">Início</a></ins></mark> <mark><ins><a href="pagina2.html">Sobre mim</a></ins></mark> <mark><ins><a href="curriculo front.html">Currículo</a></ins></mark>  
+        <mark><ins><a href="familia front.html">Família</a></ins></mark> <mark><ins><a href="favoritos front.html">Favoritos</a></ins> <mark><ins><a href="Hobbies front.html">Hobbies</a></ins></mark></h2> </i>
+        <hr>
+        <h2>Favoritos</h2>
+        <a href="https://internacional.com.br/"><h3><I>INTERNACIONAL</I></h3></a>
+        <P>Melhor time do Estado.</P>
+        <a href="https://www.ifsul.edu.br/"><h3><i>IFSUL</i></h3></a>
+        <p>Melhor escola do mundo.</p>
+        <a href="https://www.instagram.com/"><h3><i>INSTAGRAM</i></h3></a>
+        <p>Gosto bastante dessa rede social uso todos os dias.</p>
+        <a href="https://www.tiktok.com">TIKTOK</a>
+        <p>Rede social que uso bastante, e dá para aprender bastante.</p>
+        <a href="https://openai.com">CHATGPT</a>
+        <p>Software muito bom, ajuda bastante no dia-dia.</p>
+        <hr>
+        <h4>Feito por Francisco Ferraz</h4>
+</body>
+</html>
